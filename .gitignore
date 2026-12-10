@@ -1,0 +1,4 @@
+fingerprints.db
+*.mp4
+*.ts
+__pycache__/
